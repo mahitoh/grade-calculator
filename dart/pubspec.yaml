@@ -1,0 +1,12 @@
+name: grade_calculator
+description: Student Grade Calculator — enter scores for 6 courses and see grades.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies: {}
+
+dev_dependencies:
+  lints: ^3.0.0

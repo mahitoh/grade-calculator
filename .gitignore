@@ -1,0 +1,44 @@
+# Dart
+dart/.packages
+dart/.dart_tool/
+dart/build/
+dart/pubspec.lock
+dart/.pub-cache/
+dart/doc/api/
+*.iml
+
+# Kotlin
+kotlin/out/
+kotlin/build/
+kotlin/.gradle/
+kotlin/.idea/
+kotlin/gradlew
+kotlin/gradlew.bat
+kotlin/gradle/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# CSV files (data)
+grades.csv
+*.csv
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Backup files
+*copy*
+*.bak
+*.tmp
